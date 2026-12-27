@@ -1,0 +1,51 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/domain",
+    "crates/engine",
+    "crates/api",
+    "crates/cli",
+    "programs/sportsbook_market_engine",
+]
+default-members = [
+    "crates/domain",
+    "crates/engine",
+    "crates/api",
+    "crates/cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["Solana Sportsbook Market Engine contributors"]
+repository = "https://github.com/example/solana-sportsbook-market-engine"
+rust-version = "1.79"
+
+[workspace.dependencies]
+market-domain = { path = "crates/domain" }
+market-engine = { path = "crates/engine" }
+
+anyhow = "1.0"
+async-trait = "0.1"
+axum = { version = "0.7", features = ["macros"] }
+chrono = { version = "0.4", features = ["serde", "clock"] }
+clap = { version = "4.5", features = ["derive", "env"] }
+hex = "0.4"
+parking_lot = "0.12"
+rust_decimal = { version = "1.36", features = ["serde-with-str"] }
+rust_decimal_macros = "1.36"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+thiserror = "1.0"
+tokio = { version = "1.40", features = ["full"] }
+tower = "0.5"
+tower-http = { version = "0.5", features = ["cors", "trace", "limit", "timeout"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+uuid = { version = "1.10", features = ["serde", "v4"] }
+validator = { version = "0.18", features = ["derive"] }
+
+anchor-lang = "0.30.1"
+anchor-spl = "0.30.1"
