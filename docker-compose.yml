@@ -1,0 +1,27 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      RUST_LOG: info
+      API_BIND: 0.0.0.0:8080
+      API_OPERATOR_KEY: ${API_OPERATOR_KEY:-dev-operator-key}
+      API_ORACLE_KEY: ${API_ORACLE_KEY:-dev-oracle-key}
+      ENGINE_MIN_STAKE: ${ENGINE_MIN_STAKE:-1000000}
+      ENGINE_MAX_STAKE: ${ENGINE_MAX_STAKE:-5000000000}
+      ENGINE_MAX_PAYOUT: ${ENGINE_MAX_PAYOUT:-50000000000}
+      ENGINE_MAX_MARKET_LIABILITY: ${ENGINE_MAX_MARKET_LIABILITY:-250000000000}
+    depends_on:
+      - postgres
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: sportsbook
+      POSTGRES_PASSWORD: sportsbook
+      POSTGRES_DB: sportsbook
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./migrations:/docker-entrypoint-initdb.d:ro
