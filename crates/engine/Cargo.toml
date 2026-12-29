@@ -1,0 +1,24 @@
+[package]
+name = "market-engine"
+description = "Off-chain sportsbook market engine: catalog, odds, risk, settlement, and bet lifecycle"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+market-domain = { workspace = true }
+chrono = { workspace = true }
+parking_lot = { workspace = true }
+rust_decimal = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+uuid = { workspace = true }
+
+[dev-dependencies]
+pretty_assertions = "1.4"
+rust_decimal_macros = { workspace = true }

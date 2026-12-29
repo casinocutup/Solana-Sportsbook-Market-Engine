@@ -1,0 +1,13 @@
+{
+  "bettor": "DemoBettor1111111111111111111111111111111",
+  "stake_minor": 1000000,
+  "accept_odds_changes": false,
+  "selections": [
+    {
+      "market_id": "REPLACE_MARKET_ID",
+      "outcome_id": "REPLACE_OUTCOME_ID",
+      "quoted_odds": { "format": "decimal", "value": "2.10" },
+      "odds_version": 1
+    }
+  ]
+}

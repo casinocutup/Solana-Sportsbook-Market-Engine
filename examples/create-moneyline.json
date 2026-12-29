@@ -1,0 +1,19 @@
+{
+  "event_id": "REPLACE_EVENT_ID",
+  "kind": "moneyline",
+  "name": "Match winner",
+  "line": null,
+  "in_play": false,
+  "outcomes": [
+    {
+      "key": "home",
+      "name": "Home",
+      "odds": { "format": "decimal", "value": "2.10" }
+    },
+    {
+      "key": "away",
+      "name": "Away",
+      "odds": { "format": "american", "value": -120 }
+    }
+  ]
+}

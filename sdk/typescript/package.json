@@ -1,0 +1,19 @@
+{
+  "name": "@sportsbook/market-engine-sdk",
+  "version": "0.1.0",
+  "description": "TypeScript client for the Solana sportsbook market engine API",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "src"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
